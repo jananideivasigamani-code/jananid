@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janani D — Digital Marketing Executive | Performance Marketing | SEO</title>
+<meta name="description" content="Janani D — Digital Marketing / Performance Marketing / SEO Executive portfolio. Case studies in Meta Ads lead generation and SEO optimisation, Chennai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #F1F2ED;
+    --paper-card: rgba(255,255,255,.55);
+    --paper-card-2: rgba(255,255,255,.38);
+    --work-bg: #E4EEEC;
+    --skills-bg: #F5EFE1;
+    --contact-bg: #1B2430;
+    --contact-text: #F1F2ED;
+    --contact-text-soft: #9AA3AE;
+    --contact-accent: #E2848A;
+    --ink: #1B2430;
+    --ink-soft: #55606E;
+    --ink-faint: #8A9199;
+    --redline: #C81D25;
+    --redline-tint: #F3DEDC;
+    --teal: #2B6777;
+    --teal-tint: #DCE7E7;
+    --gold: #97742B;
+    --gold-tint: #EDE3CB;
+    --rule: #C9CBC1;
+    --rule-soft: #DBDCD4;
+    --good: #2E6F4E;
+    --good-tint: #DCE9E1;
+    --watch: #97742B;
+    --watch-tint: #EDE3CB;
+    --low: #A83A2E;
+    --low-tint: #F0DBD7;
+    --max: 940px;
+  }
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a{ color: inherit; }
+  .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+  img{ max-width:100%; display:block; }
+
+  .eyebrow{
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- masthead ---------- */
+  header.masthead{
+    border-bottom: 1px solid var(--rule);
+    position: sticky; top: 0;
+    background: var(--paper);
+    z-index: 30;
+  }
+  .masthead-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 16px 28px; max-width: var(--max); margin: 0 auto;
+  }
+  .mark{ font-family: 'Newsreader', serif; font-weight: 600; font-size: 20px; }
+  nav.top-nav{ display:flex; gap: 22px; font-family:'IBM Plex Mono', monospace; font-size: 12.5px; letter-spacing: 0.04em; }
+  nav.top-nav a{ text-decoration:none; color: var(--ink-soft); border-bottom: 1px solid transparent; padding-bottom: 2px; transition: color .15s, border-color .15s; }
+  nav.top-nav a:hover{ color: var(--ink); border-color: var(--redline); }
+  .nav-toggle{ display:none; background:none; border:none; cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:12px; }
+
+  /* ---------- hero ---------- */
+  .hero{ padding: 68px 0 52px; }
+  .hero .eyebrow{ margin-bottom: 18px; }
+  h1.name{ font-family:'Newsreader', serif; font-weight: 500; font-size: clamp(40px, 6.4vw, 64px); line-height: 1.03; margin: 0 0 6px; }
+  .role-line{ font-family:'IBM Plex Mono', monospace; font-size: 14px; color: var(--teal); margin: 0 0 28px; }
+  .redline-para{ font-family:'Newsreader', serif; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.6; max-width: 700px; color: var(--ink); margin: 0 0 32px; }
+  .strike{ position: relative; color: var(--ink-faint); }
+  .strike::after{ content:""; position:absolute; left:-2px; right:-2px; top:52%; height: 1.5px; background: var(--redline); transform: scaleX(0); transform-origin: left; animation: strikeIn .6s ease-out .5s forwards; }
+  .insert{ color: var(--redline); font-style: italic; }
+  @keyframes strikeIn{ to{ transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce){ .strike::after{ animation: none; transform: scaleX(1); } }
+
+  .cta-row{ display:flex; flex-wrap:wrap; gap: 14px; }
+  .btn{ font-family:'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .03em; text-decoration:none; padding: 11px 20px; border-radius: 3px; display:inline-flex; align-items:center; gap:8px; }
+  .btn-primary{ background: var(--ink); color: var(--paper); }
+  .btn-primary:hover{ background: var(--redline); }
+  .btn-ghost{ border: 1px solid var(--ink); color: var(--ink); }
+  .btn-ghost:hover{ border-color: var(--redline); color: var(--redline); }
+
+  /* ---------- sections ---------- */
+  section{ padding: 56px 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type{ border-bottom:none; }
+  #work{ background: var(--work-bg); }
+  #skills{ background: var(--skills-bg); }
+  #certifications{ background: var(--skills-bg); }
+  .section-head{ display:flex; align-items:baseline; gap:14px; margin-bottom: 30px; }
+  .section-num{ font-family:'IBM Plex Mono', monospace; font-size:12px; color: var(--redline); }
+  h2.section-title{ font-family:'Newsreader', serif; font-weight: 500; font-size: 27px; margin: 0; }
+  .section-sub{ font-family:'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink-soft); margin: -22px 0 30px; }
+
+  /* ---------- snapshot stat strip ---------- */
+  .stat-strip{
+    display:grid; grid-template-columns: repeat(6, 1fr);
+    border: 1px solid var(--rule); border-radius: 4px; overflow:hidden;
+    margin-bottom: 30px; background: var(--paper-card);
+  }
+  .stat-cell{ padding: 16px 14px; border-right: 1px solid var(--rule); text-align:center; }
+  .stat-cell:last-child{ border-right:none; }
+  .stat-num{ font-family:'Newsreader', serif; font-weight:600; font-size: 22px; color: var(--ink); display:block; line-height:1.1; }
+  .stat-lbl{ font-family:'IBM Plex Mono', monospace; font-size: 10px; color: var(--ink-soft); text-transform:uppercase; letter-spacing:.04em; margin-top:5px; display:block; }
+
+  /* ---------- case group ---------- */
+  .case-group-head{ font-family:'Newsreader', serif; font-style:italic; font-size: 22px; margin: 0 0 4px; display:inline-block; }
+  .badge{ font-family:'IBM Plex Mono', monospace; font-size: 10.5px; text-transform:uppercase; letter-spacing:.06em; padding: 4px 10px; border-radius: 2px; margin-left: 12px; vertical-align: middle; position:relative; top:-2px; }
+  .badge-client{ background: var(--teal-tint); color: var(--teal); }
+  .badge-intern{ background: var(--gold-tint); color: var(--gold); }
+  .case-group-meta{ font-family:'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-soft); margin: 0 0 20px; }
+  .case-outer{ background: var(--paper-card); border: 1px solid var(--rule); border-radius: 4px; padding: 28px 28px 24px; margin-bottom: 26px; }
+
+  /* mini campaign cards */
+  .camp-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 22px; }
+  .camp-card{ background: var(--paper-card-2); border: 1px solid var(--rule-soft); border-radius: 3px; padding: 16px 16px 14px; }
+  .camp-title{ font-family:'IBM Plex Mono', monospace; font-size: 11px; text-transform:uppercase; letter-spacing:.06em; color: var(--redline); margin: 0 0 3px; }
+  .camp-dates{ font-family:'IBM Plex Mono', monospace; font-size: 10.5px; color: var(--ink-faint); margin: 0 0 12px; }
+  .camp-metrics{ display:flex; flex-wrap:wrap; gap: 6px 10px; margin-bottom: 12px; }
+  .camp-metric{ font-family:'IBM Plex Mono', monospace; font-size: 11px; }
+  .camp-metric b{ display:block; font-family:'Newsreader',serif; font-size:16px; font-weight:600; color:var(--ink); }
+  .camp-verdict{ font-size: 12.5px; color: var(--ink-soft); line-height:1.5; border-top: 1px dashed var(--rule); padding-top: 10px; }
+  .status-pill{ display:inline-block; font-family:'IBM Plex Mono', monospace; font-size: 9.5px; text-transform:uppercase; letter-spacing:.05em; padding: 2px 7px; border-radius: 2px; margin-left:6px; vertical-align:middle; }
+  .status-good{ background: var(--good-tint); color: var(--good); }
+  .status-watch{ background: var(--watch-tint); color: var(--watch); }
+  .status-low{ background: var(--low-tint); color: var(--low); }
+
+  /* audience table */
+  .data-table{ width:100%; border-collapse: collapse; font-size: 13.5px; margin-bottom: 4px; }
+  .data-table th{ font-family:'IBM Plex Mono', monospace; font-size: 10.5px; text-transform:uppercase; letter-spacing:.04em; color: var(--ink-soft); text-align:left; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  .data-table td{ padding: 9px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align:middle; }
+  .data-table tr:last-child td{ border-bottom:none; }
+  .data-table td.num, .data-table th.num{ text-align:right; font-family:'IBM Plex Mono', monospace; }
+  .row-best td{ background: var(--good-tint); }
+  .row-excl td{ color: var(--ink-faint); }
+  .table-wrap{ overflow-x:auto; margin: 18px 0 20px; }
+  .table-title{ font-family:'IBM Plex Mono', monospace; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color: var(--ink-soft); margin: 22px 0 4px; }
+
+  /* learnings */
+  .learnings{ list-style:none; margin: 0; padding: 0; display:grid; gap: 10px; }
+  .learnings li{ display:grid; grid-template-columns: 30px 1fr; gap: 12px; font-size: 13.5px; line-height:1.55; }
+  .learnings .lnum{ font-family:'IBM Plex Mono', monospace; color: var(--redline); font-size: 12px; padding-top:1px; }
+  .learnings b{ color: var(--ink); }
+
+  /* blueprint */
+  .blueprint-note{ font-size: 13px; color: var(--ink-soft); margin: 14px 0 0; font-style:italic; font-family:'Newsreader', serif; }
+
+  .case-desc{ margin: 0 0 18px; max-width: 660px; color: var(--ink); font-size: 15px; }
+  .case-tags{ margin-top:18px; display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{ font-family:'IBM Plex Mono', monospace; font-size: 11px; border: 1px solid var(--rule); padding: 4px 9px; border-radius: 2px; color: var(--ink-soft); background: rgba(255,255,255,.4); }
+
+  /* writing sample */
+  .writing-sample{ background: var(--paper-card-2); border: 1px solid var(--rule-soft); border-radius: 3px; padding: 22px 24px; margin: 18px 0; }
+  .writing-sample .ws-label{ font-family:'IBM Plex Mono', monospace; font-size: 10.5px; text-transform:uppercase; letter-spacing:.06em; color: var(--redline); margin: 0 0 10px; }
+  .writing-sample h4{ font-family:'Newsreader', serif; font-weight:600; font-size: 17px; margin: 0 0 8px; }
+  .writing-sample p{ font-size: 13.5px; color: var(--ink-soft); line-height: 1.7; margin: 0 0 10px; }
+  .writing-sample p:last-child{ margin-bottom:0; }
+  .ws-faq{ margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--rule); }
+  .ws-faq .q{ font-weight:600; font-size:13px; margin: 0 0 4px; }
+  .ws-faq .a{ font-size: 13px; color: var(--ink-soft); margin:0 0 12px; }
+
+  .asset-slot{ margin-top: 16px; border: 1px dashed var(--rule); border-radius: 3px; padding: 12px 16px; font-family:'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-faint); background: rgba(255,255,255,.3); }
+
+  /* ---------- ad-set performance charts ---------- */
+  .chart-block{ background: var(--paper-card-2); border: 1px solid var(--rule-soft); border-radius: 3px; padding: 22px 24px 8px; margin: 18px 0; }
+  .mini-stats{ display:grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 22px; }
+  .mini-stat{ text-align:center; padding: 10px 6px; border: 1px solid var(--rule-soft); border-radius: 3px; background: rgba(255,255,255,.4); }
+  .mini-stat b{ display:block; font-family:'Newsreader', serif; font-weight:600; font-size: 19px; color: var(--ink); }
+  .mini-stat span{ font-family:'IBM Plex Mono', monospace; font-size: 9.5px; text-transform:uppercase; letter-spacing:.04em; color: var(--ink-soft); }
+  .chart-legend{ display:flex; gap:14px; margin: 0 0 6px; font-family:'IBM Plex Mono', monospace; font-size: 11px; color: var(--ink-soft); }
+  .chart-legend span{ display:flex; align-items:center; gap:5px; }
+  .swatch{ width:9px; height:9px; border-radius:2px; display:inline-block; }
+  .chart-canvas-wrap{ position:relative; width:100%; margin-bottom: 22px; }
+
+  /* ---------- certifications ---------- */
+  .cert-grid{ display:grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .cert-card{ background: var(--paper-card); border: 1px solid var(--rule); border-radius: 4px; padding: 22px 22px 20px; display:flex; gap: 16px; align-items:flex-start; }
+  .cert-logo{ width: 40px; height: 40px; flex-shrink:0; display:flex; align-items:center; justify-content:center; background: rgba(255,255,255,.6); border-radius: 50%; border: 1px solid var(--rule-soft); }
+  .cert-logo svg{ width: 22px; height: 22px; }
+  .cert-badge-icon{ width: 40px; height: 40px; flex-shrink:0; border-radius: 50%; background: var(--redline-tint); display:flex; align-items:center; justify-content:center; font-family:'Newsreader', serif; font-weight:600; font-size: 16px; color: var(--redline); }
+  .cert-title{ font-family:'Newsreader', serif; font-weight: 600; font-size: 17px; margin: 0 0 4px; }
+  .cert-issuer{ font-family:'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-soft); margin: 0 0 8px; }
+  .cert-desc{ font-size: 13.5px; color: var(--ink-soft); margin: 0; line-height: 1.6; }
+
+  /* ---------- skills ---------- */
+  .skills-grid{ display:grid; grid-template-columns: repeat(2, 1fr); gap: 26px 40px; }
+  .skill-cat h3{ font-family:'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--redline); margin: 0 0 10px; }
+  .skill-cat p{ margin:0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.65; }
+
+  /* ---------- experience ---------- */
+  .history-item{ display:grid; grid-template-columns: 130px 1fr; gap: 18px; padding: 20px 0; border-top: 1px solid var(--rule); }
+  .history-item:first-child{ border-top:none; }
+  .history-date{ font-family:'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink-soft); padding-top: 3px; }
+  .history-role{ font-family:'Newsreader', serif; font-size: 18px; font-weight: 500; margin: 0 0 3px; }
+  .history-org{ font-size: 14px; color: var(--ink-soft); margin: 0 0 8px; }
+  .history-item ul{ margin: 8px 0 0; padding-left: 18px; }
+  .history-item li{ font-size: 14.5px; color: var(--ink); margin-bottom: 5px; }
+  .history-note{ font-size: 14px; color: var(--ink-soft); font-style: italic; font-family:'Newsreader', serif; }
+
+  /* ---------- education ---------- */
+  .edu-row{ display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; padding: 14px 0; border-top:1px solid var(--rule); }
+  .edu-row:first-child{ border-top:none; }
+  .edu-title{ font-weight: 600; font-size: 15px; }
+  .edu-sub{ font-size: 13.5px; color: var(--ink-soft); }
+  .edu-date{ font-family:'IBM Plex Mono', monospace; font-size: 12.5px; color: var(--ink-soft); white-space:nowrap; }
+
+  /* ---------- colophon / footer ---------- */
+  footer.colophon{ padding: 52px 0 68px; background: var(--contact-bg); color: var(--contact-text); }
+  footer.colophon .section-num{ color: var(--contact-accent); }
+  footer.colophon h2.section-title{ color: var(--contact-text); }
+  .colophon-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+  .colophon-item{ font-size: 14.5px; }
+  .colophon-item .lbl{ font-family:'IBM Plex Mono', monospace; font-size: 11px; color: var(--contact-accent); text-transform:uppercase; letter-spacing:.08em; display:block; margin-bottom:4px; }
+  .colophon-item a{ color: var(--contact-text); text-decoration: none; border-bottom: 1px solid rgba(241,242,237,.3); }
+  .colophon-item a:hover{ border-color: var(--contact-accent); color: var(--contact-accent); }
+  .fine{ margin-top: 40px; font-family:'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--contact-text-soft); }
+
+  .reveal{ opacity:0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
+  .reveal.in{ opacity:1; transform: none; }
+
+  @media (max-width: 760px){
+    .stat-strip{ grid-template-columns: repeat(3, 1fr); }
+    .stat-cell:nth-child(3){ border-right:none; }
+    .stat-cell{ border-bottom: 1px solid var(--rule); }
+    .camp-grid{ grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px){
+    nav.top-nav{ position: absolute; top: 100%; left:0; right:0; background: var(--paper); flex-direction: column; padding: 16px 28px 20px; border-bottom: 1px solid var(--rule); display:none; }
+    nav.top-nav.open{ display:flex; }
+    .nav-toggle{ display:block; }
+    .skills-grid{ grid-template-columns: 1fr; }
+    .cert-grid{ grid-template-columns: 1fr; }
+    .history-item{ grid-template-columns: 1fr; }
+    .colophon-grid{ grid-template-columns: 1fr; }
+    .stat-strip{ grid-template-columns: repeat(2,1fr); }
+    .stat-cell:nth-child(3){ border-right:1px solid var(--rule); }
+    .stat-cell:nth-child(2n){ border-right:none; }
+  }
+  @media print{
+    header.masthead{ position: static; }
+    .reveal{ opacity:1; transform:none; }
+    section{ break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="mark">Janani D.</div>
+    <button class="nav-toggle" id="navToggle">MENU ▾</button>
+    <nav class="top-nav" id="topNav">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">Portfolio — Chennai, India</p>
+    <h1 class="name">Janani D.</h1>
+    <p class="role-line">Digital Marketing Executive · Performance Marketing · SEO — Google Ads · Meta Ads · Lead Generation</p>
+    <p class="redline-para">
+      Digital Marketing Executive with hands-on SEO and paid ads experience — proven on a live Meta Ads
+      campaign I ran end-to-end, CTR <span class="strike">0.46%</span><span class="insert"> 0.98%</span>,
+      3 admissions closed on ₹5,115. Backing that up: three years running 150+ concurrent publishing
+      projects taught me deadlines, stakeholders, and clear reporting under pressure — skills I've moved
+      from <span class="strike">Project Manager, Publishing</span><span class="insert"> Digital Marketing</span>.
+      I am looking for roles that offer potential for growth and learning in the Digital Marketing landscape.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#work">View case studies</a>
+      <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/1Piv1pAox11VJFqUj2XrDjrUSpxjKEpot" target="_blank" rel="noopener">Full portfolio (Drive)</a>
+      <a class="btn btn-ghost" href="mailto:jananideivasigamani@gmail.com">Email me</a>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Case files</h2>
+    </div>
+
+    <!-- ============ META ADS CASE STUDY ============ -->
+    <div class="case-outer reveal">
+      <p class="case-group-head">Happy Days International Playschool<span class="badge badge-client">Real Client Project</span></p>
+      <p class="case-group-meta">Sembakkam, Chennai — Meta Ads Lead Generation — Apr 3 – Jun 4, 2026 (3 campaigns / 8 weeks)</p>
+
+      <p class="case-desc">
+        End-to-end ownership of a three-campaign Meta Ads programme for 2026–27 preschool admissions —
+        strategy, setup, creative review, optimisation, and reporting. Each campaign answered a question
+        the last one raised, instead of just repeating it with more budget.
+      </p>
+
+      <div class="stat-strip">
+        <div class="stat-cell"><span class="stat-num">₹5,115</span><span class="stat-lbl">Total Spend</span></div>
+        <div class="stat-cell"><span class="stat-num">53,677</span><span class="stat-lbl">Impressions</span></div>
+        <div class="stat-cell"><span class="stat-num">8</span><span class="stat-lbl">Total Leads</span></div>
+        <div class="stat-cell"><span class="stat-num">₹639</span><span class="stat-lbl">Blended CPL</span></div>
+        <div class="stat-cell"><span class="stat-num">3</span><span class="stat-lbl">Admissions</span></div>
+        <div class="stat-cell"><span class="stat-num">29.3x</span><span class="stat-lbl">ROAS (Yr 1)</span></div>
+      </div>
+
+      <p class="table-title">Campaign-by-campaign</p>
+      <div class="camp-grid">
+        <div class="camp-card">
+          <p class="camp-title">C1 — Test Lead</p>
+          <p class="camp-dates">Apr 3–8 · 6 days · ₹700</p>
+          <div class="camp-metrics">
+            <span class="camp-metric"><b>0.46%</b>CTR</span>
+            <span class="camp-metric"><b>1</b>lead</span>
+            <span class="camp-metric"><b>₹700</b>CPL</span>
+          </div>
+          <p class="camp-verdict">Too small for volume, but nailed <b>female 25–34</b> as the converting audience and flagged the lead form as the real bottleneck.<span class="status-pill status-watch">Diagnostic</span></p>
+        </div>
+        <div class="camp-card">
+          <p class="camp-title">C2 — Engagement</p>
+          <p class="camp-dates">Apr 26–May 2 · 7 days · ₹836</p>
+          <div class="camp-metrics">
+            <span class="camp-metric"><b>4</b>leads (WhatsApp)</span>
+            <span class="camp-metric"><b>₹209</b>CPL</span>
+          </div>
+          <p class="camp-verdict">Wrong objective for scale, but generated 4 leads through WhatsApp — proof this audience converts through conversation, not just forms.<span class="status-pill status-good">Insight</span></p>
+        </div>
+        <div class="camp-card">
+          <p class="camp-title">C3 — Main Lead</p>
+          <p class="camp-dates">May 16–Jun 4 · 20 days · ₹3,579</p>
+          <div class="camp-metrics">
+            <span class="camp-metric"><b>0.98%</b>CTR</span>
+            <span class="camp-metric"><b>3</b>leads</span>
+            <span class="camp-metric"><b>₹1,167</b>CPL</span>
+          </div>
+          <p class="camp-verdict">Best creative performance of the three — but form completion (1.6%), not targeting, capped lead volume.<span class="status-pill status-low">Bottleneck found</span></p>
+        </div>
+      </div>
+
+      <p class="table-title">Age &amp; gender breakdown — Campaign 3</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Segment</th><th class="num">Impressions</th><th class="num">Spend</th><th class="num">Leads</th><th class="num">CPL</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr class="row-best"><td>Female 25–34</td><td class="num">6,369</td><td class="num">₹672</td><td class="num">1</td><td class="num">₹672</td><td>Best — scale in C4</td></tr>
+            <tr><td>Male 25–34</td><td class="num">12,582</td><td class="num">₹962</td><td class="num">1</td><td class="num">₹962</td><td>Keep — secondary</td></tr>
+            <tr><td>35–44 combined</td><td class="num">10,853</td><td class="num">₹1,329</td><td class="num">1</td><td class="num">₹1,329</td><td>Watch CPM</td></tr>
+            <tr class="row-excl"><td>45–54 / 55–64 / 65+</td><td class="num">2,030</td><td class="num">₹437</td><td class="num">0</td><td class="num">—</td><td>Exclude — zero leads, wasted</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="table-title">Key learnings — Campaign 3</p>
+      <ul class="learnings">
+        <li><span class="lnum">L1</span><span><b>C1 and C2 findings were applied directly into C3</b> — the 45–54, 55–64, and 65+ age groups were excluded going in, since they'd converted zero leads in earlier testing.</span></li>
+        <li><span class="lnum">L2</span><span><b>Lead form cut from 5 fields (C1) to 3 fields (C3)</b> — the shorter form assisted more completed submissions once the campaign scaled up.</span></li>
+        <li><span class="lnum">L3</span><span><b>The real bottleneck was targeting radius</b> — a tight ~5km radius meant the same audience saw the ad repeatedly, pushing frequency to 2.93 and CPM up to ₹104 over the 20-day run.</span></li>
+        <li><span class="lnum">L4</span><span><b>Creative ran primarily in English</b> throughout the campaign.</span></li>
+        <li><span class="lnum">L5</span><span><b>Meta's algorithm favoured Facebook over Instagram</b> given the age and demographic targeting selected — Facebook CPM held at ₹104 against ₹705 on Instagram, with zero leads from Instagram.</span></li>
+      </ul>
+
+      <div class="case-tags">
+        <span class="tag">Meta Business Suite</span>
+        <span class="tag">A/B Testing</span>
+        <span class="tag">Audience Segmentation</span>
+        <span class="tag">Lead Form Optimisation</span>
+        <span class="tag">CPL / CTR / ROAS Tracking</span>
+        <span class="tag">WhatsApp Follow-up Strategy</span>
+      </div>
+      <p class="table-title">Ad set breakdown — Meta Ads Manager</p>
+      <div class="chart-block">
+        <div class="mini-stats">
+          <div class="mini-stat"><b>₹5,115</b><span>Total spent</span></div>
+          <div class="mini-stat"><b>53,677</b><span>Impressions</span></div>
+          <div class="mini-stat"><b>8 leads</b><span>Total results</span></div>
+        </div>
+
+        <p class="table-title" style="margin-top:0;">Amount spent by ad set</p>
+        <div class="chart-canvas-wrap" style="height:200px;">
+          <canvas id="metaSpendChart" role="img" aria-label="Bar chart of amount spent in rupees across five Meta ad sets, totalling 5115 rupees">Instagram waste 78, Facebook main 3505, Test paused 0, Test Lead 700, Engagement 836</canvas>
+        </div>
+
+        <p class="table-title">Impressions vs reach by ad set</p>
+        <div class="chart-legend">
+          <span><span class="swatch" style="background:#2B6777;"></span>Impressions</span>
+          <span><span class="swatch" style="background:#97742B;"></span>Reach</span>
+        </div>
+        <div class="chart-canvas-wrap" style="height:220px;">
+          <canvas id="metaReachChart" role="img" aria-label="Grouped bar chart comparing impressions and reach across five Meta ad sets">Instagram 111 impressions 40 reach, Facebook main 33637 impressions 11480 reach, Test paused 0, Test Lead 6563 impressions 3610 reach, Engagement 13344 impressions 6961 reach</canvas>
+        </div>
+
+        <p class="table-title">Cost per result — ad sets with results only</p>
+        <div class="chart-canvas-wrap" style="height:170px;">
+          <canvas id="metaCplChart" role="img" aria-label="Horizontal bar chart of cost per result in rupees for the three ad sets that produced results">Facebook main 1168.29 per lead, Test Lead 700 per lead, Engagement 209.09 per lead</canvas>
+        </div>
+      </div>
+      <div class="asset-slot">[ Add ad creative screenshots from your Drive folder here ]</div>
+    </div>
+
+    <!-- ============ SEO CASE STUDY ============ -->
+    <div class="case-outer reveal">
+      <p class="case-group-head">Kallos Aesthetic Clinic<span class="badge badge-intern">Internship Project</span></p>
+      <p class="case-group-meta">Chennai — SEO &amp; Website Optimisation Internship — Jun 2026</p>
+
+      <p class="case-desc">
+        Keyword research and search-intent analysis for the clinic's aesthetic and dermatology pages,
+        followed by a competitor gap analysis (vs. Oliva, Kaya) that found the site wasn't ranking for its
+        own primary keyword at all. Rebuilt the on-page structure — titles, meta descriptions, H1–H3,
+        URLs, internal linking, alt text — and wrote the page copy from scratch.
+      </p>
+
+      <div class="writing-sample">
+        <p class="ws-label">Writing sample — actual page copy delivered</p>
+        <h4>Skin Whitening &amp; Lightening Treatments in Chennai | Cost &amp; Procedure</h4>
+        <p>"The skin is the largest organ of the human body and it usually reflects the first signs of
+        our health, environment and lifestyle. In a city like Chennai, where humidity and temperature go
+        hand in hand, daily sun exposure and pollution combined with stress and dehydration can gradually
+        lead to pigmentation, dullness, uneven skin tone and skin damage."</p>
+        <p>Page structure: causes (sun, humidity, lifestyle, climate) → concerns treated (hyperpigmentation,
+        melasma, acne marks, dull skin) → treatments (peels, medi facials, laser) → procedure &amp;
+        aftercare → FAQ block for featured-snippet targeting.</p>
+        <div class="ws-faq">
+          <p class="q">Q: What is the difference between skin whitening and skin lightening?</p>
+          <p class="a">A: Skin lightening focuses on reducing excess pigmentation and restoring your
+          natural skin tone. Skin whitening is a popular search term that generally refers to achieving a
+          brighter, more even complexion. At Kallos Aesthetics, treatments are designed to enhance your
+          skin's natural radiance rather than alter your natural skin colour.</p>
+        </div>
+      </div>
+
+      <div class="case-tags">
+        <span class="tag">Keyword Research</span>
+        <span class="tag">Technical SEO</span>
+        <span class="tag">Competitor Gap Analysis</span>
+        <span class="tag">On-page Content Writing</span>
+        <span class="tag">E-E-A-T</span>
+        <span class="tag">FAQ / Featured Snippet Targeting</span>
+        <span class="tag">Google Search Console</span>
+      </div>
+      <div class="asset-slot">[ Add before/after ranking screenshots or the full audit doc from your Drive folder here ]</div>
+    </div>
+
+    <!-- ============ MOCK GOOGLE ADS ============ -->
+    <div class="case-outer reveal">
+      <p class="case-group-head">Mock Google Ads Search Campaign</p>
+      <p class="case-group-meta">Self-directed — Skill Demonstration</p>
+      <p class="case-desc">
+        Built a full mock Search campaign structure — keyword strategy, ad groups, and quality-score
+        considerations — to put the Google Ads Search Certification into practice ahead of live budget.
+        Labelled here as a demonstration of process, not live results.
+      </p>
+      <div class="case-tags">
+        <span class="tag">Google Ads Search Certified</span>
+        <span class="tag">Keyword Strategy</span>
+        <span class="tag">Quality Score</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Core skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cat reveal">
+        <h3>SEO</h3>
+        <p>On-page, off-page, technical &amp; local SEO, keyword research, search-intent &amp; competitor gap analysis, basic LLM/AEO-style SEO, Google Search Console, basic SEMrush, Screaming Frog.</p>
+      </div>
+      <div class="skill-cat reveal">
+        <h3>Paid Campaigns</h3>
+        <p>Google Ads (Search Certified) — keyword strategy, quality score optimisation. Meta Ads — Facebook/Instagram lead-gen, A/B testing, audience &amp; creative optimisation.</p>
+      </div>
+      <div class="skill-cat reveal">
+        <h3>Analytics &amp; Reporting</h3>
+        <p>Google Analytics (GA4), CPL / CTR / ROAS tracking, performance audits, actionable client reporting.</p>
+      </div>
+      <div class="skill-cat reveal">
+        <h3>Social Media Management</h3>
+        <p>Content calendar planning, organic posting across Facebook &amp; Instagram, community engagement, coordinating creative and copy end-to-end.</p>
+      </div>
+      <div class="skill-cat reveal">
+        <h3>Content &amp; Design Tools</h3>
+        <p>Canva (creative assets &amp; ad variations), CapCut (short-form video editing for Reels &amp; ads), WordPress (content publishing &amp; on-page updates).</p>
+      </div>
+      <div class="skill-cat reveal">
+        <h3>Project &amp; Stakeholder Management</h3>
+        <p>Cross-functional coordination with content, design, and client stakeholders; requirement gathering, status reporting — sharpened over 3 years managing 150+ concurrent projects in publishing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Certifications</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-logo">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.6 6.1 29.6 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.7-.4-3.5z"/>
+            <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.5 15.1 18.9 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.6 6.1 29.6 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/>
+            <path fill="#4CAF50" d="M24 44c5.5 0 10.5-2.1 14.3-5.5l-6.6-5.6C29.7 34.6 27 35.5 24 35.5c-5.2 0-9.6-3.3-11.2-7.9l-6.5 5C9.6 39.6 16.2 44 24 44z"/>
+            <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.2 4.3-4.1 5.9l6.6 5.6C39.9 37.6 44 31.8 44 24c0-1.3-.1-2.7-.4-3.5z"/>
+          </svg>
+        </div>
+        <div>
+          <p class="cert-title">Google Ads Search Certification</p>
+          <p class="cert-issuer">Google Skillshop</p>
+          <p class="cert-desc">Covers Search campaign structure, keyword strategy, and quality score optimisation — applied directly in the mock Google Ads campaign above.</p>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-badge-icon">S</div>
+        <div>
+          <p class="cert-title">Digital Marketing with AI</p>
+          <p class="cert-issuer">Stratechgy, Anna Nagar</p>
+          <p class="cert-desc">AI-integrated digital marketing coursework covering SEO, paid campaigns, and analytics fundamentals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="colophon" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Colophon</h2>
+    </div>
+    <div class="colophon-grid">
+      <div class="colophon-item">
+        <span class="lbl">Email</span>
+        <a href="mailto:jananideivasigamani@gmail.com">jananideivasigamani@gmail.com</a>
+      </div>
+      <div class="colophon-item">
+        <span class="lbl">Phone</span>
+        <a href="tel:+917550191174">+91 75501 91174</a>
+      </div>
+      <div class="colophon-item">
+        <span class="lbl">Location</span>
+        Chennai, India
+      </div>
+      <div class="colophon-item">
+        <span class="lbl">Full portfolio</span>
+        <a href="https://drive.google.com/drive/folders/1Piv1pAox11VJFqUj2XrDjrUSpxjKEpot" target="_blank" rel="noopener">Google Drive folder</a>
+      </div>
+      <div class="colophon-item">
+        <span class="lbl">LinkedIn</span>
+        <a href="https://www.linkedin.com/in/janani-d-53a981199/" target="_blank" rel="noopener">linkedin.com/in/janani-d-53a981199</a>
+      </div>
+    </div>
+    <p class="fine">Set in Newsreader &amp; IBM Plex Mono. Last revised July 2026.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+  var adLabels = ['IG (C3)','FB main (C3)','Test (C1) paused','Test Lead (C1)','Engagement (C2)'];
+  new Chart(document.getElementById('metaSpendChart'), {
+    type: 'bar',
+    data: { labels: adLabels, datasets: [{ data: [78.31, 3504.86, 0, 700, 836.35], backgroundColor: '#C81D25', borderRadius: 3, maxBarThickness: 38 }] },
+    options: { responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}},
+      scales:{ y:{ ticks:{ callback:function(v){ return '₹'+v; }, color:'#55606E', font:{family:'IBM Plex Mono', size:10} }, grid:{color:'#DBDCD4'} },
+               x:{ ticks:{ color:'#55606E', font:{family:'IBM Plex Mono', size:10} }, grid:{display:false} } } }
+  });
+  new Chart(document.getElementById('metaReachChart'), {
+    type: 'bar',
+    data: { labels: adLabels, datasets: [
+      { label:'Impressions', data:[111,33637,0,6563,13344], backgroundColor:'#2B6777', borderRadius:3, maxBarThickness:26 },
+      { label:'Reach', data:[40,11480,0,3610,6961], backgroundColor:'#97742B', borderRadius:3, maxBarThickness:26 }
+    ]},
+    options: { responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}},
+      scales:{ y:{ ticks:{ color:'#55606E', font:{family:'IBM Plex Mono', size:10} }, grid:{color:'#DBDCD4'} },
+               x:{ ticks:{ color:'#55606E', font:{family:'IBM Plex Mono', size:10} }, grid:{display:false} } } }
+  });
+  new Chart(document.getElementById('metaCplChart'), {
+    type: 'bar',
+    data: { labels: ['FB main (C3)','Test Lead (C1)','Engagement (C2)'], datasets: [{ data: [1168.29, 700, 209.09], backgroundColor: '#1B2430', borderRadius:3, maxBarThickness:30 }] },
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}},
+      scales:{ x:{ ticks:{ callback:function(v){ return '₹'+v; }, color:'#55606E', font:{family:'IBM Plex Mono', size:10} }, grid:{color:'#DBDCD4'} },
+               y:{ ticks:{ color:'#55606E', font:{family:'IBM Plex Mono', size:10} }, grid:{display:false} } } }
+  });
+</script>
+
+<script>
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('topNav');
+  toggle.addEventListener('click', function(){ nav.classList.toggle('open'); });
+
+  var items = document.querySelectorAll('.reveal');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  items.forEach(function(el){ io.observe(el); });
+</script>
+
+</body>
+</html>
